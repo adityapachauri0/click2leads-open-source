@@ -11,10 +11,11 @@ We work with businesses in two ways:
 
 | Project | What it does |
 |---|---|
-| [search-term-classifier](https://github.com/adityapachauri0/search-term-classifier) | Sorts Google Ads search terms into relevant, not relevant and needs review, using rules you can read and change. |
 | [sophie-voice-agent](https://github.com/adityapachauri0/sophie-voice-agent) | An AI voice agent for inbound phone calls, built on Twilio. |
 
-Both are MIT licensed. Neither contains client data.
+MIT licensed. It contains no client data.
+
+More tools are being prepared for release.
 
 ## Contact
 
